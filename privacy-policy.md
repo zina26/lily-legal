@@ -24,6 +24,8 @@ Lily creates personalized guidance, reflections, summaries, songs, and spoken au
 
 We collect service activity, performance, and error information to keep Lily reliable. These records do not include your journal text, transcripts, lyrics, recordings, generated content, or account access credentials.
 
+**Usage information:** which screens and steps you reach, whether you finish them, whether a feature worked, and your app version, linked to a random identifier rather than your name, email, or Lily account. We use it only to understand where people stop and to improve Lily. It never contains what you write, say, or receive in Lily. You can turn this off in Settings.
+
 With your permission, Lily can access your microphone to record, save images to your photo library when you request it, and send reminders. You can manage these permissions in your device settings.
 
 We do not track you across other apps or websites, use advertising identifiers, collect precise device location, or sell your personal information.
@@ -48,15 +50,15 @@ Lily uses artificial intelligence to support personal reflection and create pers
 
 ### Our AI service providers
 
-We use third-party AI services and technologies from **Anthropic, OpenAI, ElevenLabs, WaveSpeed, and Mureka**, including services delivered through **OpenRouter** and **WaveSpeed**. These providers help us process language and audio and create content for you. We do not send every provider all of your information.
+We use third-party AI services and technologies from **Anthropic, OpenAI, ElevenLabs, Google, and WaveSpeed**, delivered through **WaveSpeed**. These providers help us process language and audio and create content for you. We do not send every provider all of your information.
 
 ### What each provider receives
 
-- **Anthropic (Claude)**, through OpenRouter, writes your morning guidance, evening reflections, Reset responses, summaries, and reviews. It receives your name, the focus, story, and words you choose during setup, what you write or say in reflections and Resets, and short summaries of earlier entries.
+- **Anthropic (Claude)**, through WaveSpeed, writes your morning guidance, evening reflections, Reset responses, summaries, and reviews. It receives your name, the focus, story, and words you choose during setup, what you write or say in reflections and Resets, and short summaries of earlier entries.
 - **OpenAI (Whisper)**, through WaveSpeed, transcribes a voice recording when your device cannot. It receives that recording only.
 - **ElevenLabs**, through WaveSpeed, reads your guidance and Reset responses aloud. It receives the text to be spoken.
-- **WaveSpeed** reads your guidance aloud with its own voice model when ElevenLabs is unavailable. It receives the same text to be spoken.
-- **Mureka**, through WaveSpeed, creates your personalized songs. It receives song lyrics written from your guidance.
+- **WaveSpeed** delivers these requests to the providers above, so it handles the content of each request. It also reads your guidance aloud with its own voice model when ElevenLabs is unavailable.
+- **Google (Lyria)**, through WaveSpeed, creates your personalized songs. It receives song lyrics written from your guidance.
 
 ### How our providers protect your data
 
@@ -131,6 +133,8 @@ We use **Supabase** to host account information, entries, and generated content 
 We encrypt information sent between your device and our servers, restrict access to what is needed to operate the service, and use account-based access controls to protect your private content.
 
 We take steps to protect your information, but no system or internet transmission is completely secure. We cannot guarantee that unauthorized access will never occur.
+
+**Usage analytics.** We use **PostHog** to process the usage information described in section 2. It is stored in the United States. PostHog acts as our processor. We do not use it for advertising or to track you across other apps or websites, and we do not record your screen.
 
 ## 11. Your rights
 
