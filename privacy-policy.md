@@ -134,7 +134,7 @@ We encrypt information sent between your device and our servers, restrict access
 
 We take steps to protect your information, but no system or internet transmission is completely secure. We cannot guarantee that unauthorized access will never occur.
 
-**Usage analytics.** We use **PostHog** to process the usage information described in section 2. It is stored in the European Union. PostHog acts as our processor. We do not use it for advertising or to track you across other apps or websites, and we do not record your screen.
+**Usage analytics.** We use **PostHog** to process the usage information described in section 2. It is stored in the United States. PostHog acts as our processor. We do not use it for advertising or to track you across other apps or websites, and we do not record your screen.
 
 ## 11. Your rights
 
